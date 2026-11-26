@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>{% block title %}CampusConnect{% endblock %}</title>
+
+   {% load static %}
+
+<link rel="stylesheet" href="{% static 'portal/css/style.css' %}">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="brand">
+            <img src="{% static 'portal/images/logo.png' %}"
+                 alt="CampusConnect student portal logo">
+            <h2>CampusConnect</h2>
+        </div>
+
+        {% include 'portal/partials/navbar.html' %}
+
+    </header>
+
+    <main id="main-content">
+
+        {% block content %}
+        {% endblock %}
+
+    </main>
+
+    <footer>
+        <p>© 2026 CampusConnect | Python Programming 2</p>
+    </footer>
+
+</body>
+</html>
